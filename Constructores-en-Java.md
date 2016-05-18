@@ -31,14 +31,60 @@ Es un constructor que recibe por parámetro un objeto del mismo tipo de la clase
 
 ***
 
-/* Ejemplo */
-public MismoNombreQueLaClase (tipo parámetro1, tipo parámetro2 …, tipo parámetro n ) {
-        campo1 = valor o parámetro;
-        campo2 = valor o parámetro;
-        .
-        .
-        .
-        campo n = valor o parámetro;
-}
+`/* Ejemplo */`
+`public class Aclaracion`
+`{`
+	`private int atributo1;`
+	`private int atributo2;`
+	`private String atributo3;`
+
+	`//Declaramos un constructor`
+	`public Aclaracion(int attr1, int attr2, String attr3)`
+	`{`
+		`atributo1 = attr1;`
+		`atributo2 = attr2;`
+		`atributo3 = attr3;`
+	`}`
+
+	`public static void main(String[] args)`
+	`{`
+		`Aclaracion ac = new Aclaracion(5, 10, "x");//Creamos un objeto enviando parámetros al constructor`
+
+		`System.out.println(ac.atributo1 + ", " + ac.atributo2 + ", " +ac.atributo3);//Mostramos el valor de los atributos`
+        `//Imprime '5, 10, x'`
+	`}`
+`}`
 
 ***
+
+**Sobrecarga de constructores o métodos.**
+
+`//Ejemplo de clase con dos constructores y un método`
+`public class Persona {`
+    `private String nombre;`
+    `private int edad;`
+ 
+    `public Persona (String nombrePersona) {   //CONSTRUCTOR 1`
+       `nombre = nombrePersona;`
+       `edad = 0;     }`
+   
+    `public Persona () {   //CONSTRUCTOR2`
+       `nombre = "";`
+       `edad = 0;     }`
+ 
+    `public String getNombre () { return nombre; }  //Cierre del método`
+`} //Cierre de la clase`
+
+La clase denominada Persona, nos permite crear objetos de tipo Persona. Todo objeto de tipo Persona estará definido por dos campos: nombre (tipo String) y edad (tipo entero), y admitirá un método: getNombre(). Al realizar la invocación nombreDelObjeto.getNombre() obtendremos el atributo nombre del objeto.
+
+La clase tiene dos constructores. Con la que se pueden crear personas de dos maneras distintas:
+
+a) Personas que se creen con el constructor 1: habrá de indicarse, además del nombre del objeto, el parámetro que transmite el nombre de la persona.
+
+b) Personas que se creen con el constructor 2: no requieren parámetros para su creación y se inicializan a unos valores por defecto (nombre cadena vacía y edad cero).
+
+Cuando más de un constructor o método tienen el mismo nombre pero distintos parámetros decimos que el constructor o método está sobrecargado. La sobrecarga de constructores o métodos permite llevar a cabo una tarea de distintas maneras (por ejemplo crear un objeto Persona con un nombre ya establecido o crearlo sin nombre establecido).
+
+
+
+ 
