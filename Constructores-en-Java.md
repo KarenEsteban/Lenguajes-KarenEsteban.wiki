@@ -29,6 +29,8 @@ Este tipo de constructor se lo llama como constructor no-args, ya que no recibe 
 
 Es un constructor que recibe por parámetro un objeto del mismo tipo de la clase, asignando atributo por atributo al nuevo objeto generado.
 
+***
+
 /* Ejemplo */
 public MismoNombreQueLaClase (tipo parámetro1, tipo parámetro2 …, tipo parámetro n ) {
         campo1 = valor o parámetro;
@@ -38,3 +40,5 @@ public MismoNombreQueLaClase (tipo parámetro1, tipo parámetro2 …, tipo pará
         .
         campo n = valor o parámetro;
 }
+
+***
